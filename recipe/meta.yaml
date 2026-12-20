@@ -3,7 +3,7 @@
 
 package:
   name: r-gpca
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7ce6c5f90758f9c208bc192ee1a7a423cb1f3de456ad9534bfdff646440b8bfa
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
